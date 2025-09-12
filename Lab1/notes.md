@@ -1,0 +1,3 @@
+- i got stuck on getting the bun run dev to work because of a directory issue 
+- bun version also wasnt showing up for same reason.
+- everything else is good after that
